@@ -1,0 +1,8 @@
+name: "examples/docker-simple"
+description: "runs a simple command in docker"
+runs:
+  using: docker
+  image: alpine:3.20
+  args:
+    - echo
+    - hello from docker simple example

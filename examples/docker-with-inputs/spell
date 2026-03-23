@@ -1,0 +1,16 @@
+name: "examples/docker-with-inputs"
+description: "passes task inputs into docker command arguments"
+inputs:
+  message:
+    description: "message printed by the container"
+    required: true
+  audience:
+    description: "who the message is for"
+    default: "world"
+runs:
+  using: docker
+  image: alpine:3.20
+  args:
+    - sh
+    - -lc
+    - echo "${INPUT_MESSAGE}, ${INPUT_AUDIENCE}!"

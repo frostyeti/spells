@@ -1,0 +1,12 @@
+name: "examples/deno-with-inputs"
+description: "runs a deno ts file with task inputs"
+inputs:
+  greeting:
+    description: "greeting text"
+    required: true
+  runtime:
+    description: "runtime label"
+    default: "deno"
+runs:
+  using: deno
+  main: main.ts

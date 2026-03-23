@@ -1,0 +1,12 @@
+name: "examples/bun-with-inputs"
+description: "runs a bun main.ts file with task inputs"
+inputs:
+  greeting:
+    description: "greeting text"
+    required: true
+  language:
+    description: "language label"
+    default: "bun"
+runs:
+  using: bun
+  main: main.ts

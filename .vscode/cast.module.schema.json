@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema",
+  "$id": "cast.mod.schema.json",
+  "title": "Cast Module Schema",
+  "type": "object",
+  "description": "Experimental reusable module format.",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Module id. Prefer lowercase hyphenated ids.",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": { "type": "string", "description": "Module display name." },
+    "version": { "type": "string", "description": "Module version." },
+    "description": { "type": "string", "description": "Module description." },
+    "imports": { "$ref": "castfile.schema.json#/definitions/imports" },
+    "env": { "$ref": "castfile.schema.json#/definitions/env" },
+    "dotenv": { "$ref": "castfile.schema.json#/definitions/dotenvs" },
+    "paths": { "$ref": "castfile.schema.json#/definitions/paths" },
+    "meta": { "$ref": "castfile.schema.json#/definitions/meta" },
+    "tasks": { "$ref": "castfile.schema.json#/definitions/tasks" },
+    "inventory": { "$ref": "castfile.schema.json#/definitions/inventory" }
+  },
+  "additionalProperties": true
+}

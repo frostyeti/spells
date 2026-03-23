@@ -1,0 +1,7 @@
+name: "examples/hello-world"
+description: "runs hello world"
+runs:
+  using: composite
+  steps:
+    - uses: bash
+      run: echo hello world

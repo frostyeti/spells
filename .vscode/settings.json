@@ -1,0 +1,10 @@
+{
+    "yaml.schemas": {
+        ".vscode/castfile.schema.json": "castfile",
+        ".vscode/cast.spell.schema.json": "spell"
+    },
+    "files.associations": {
+        "castfile": "yaml",
+        "spell": "yaml"
+    }
+}
